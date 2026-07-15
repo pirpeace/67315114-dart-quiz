@@ -1,4 +1,4 @@
-class  MenuItem(){
+class  MenuItem{
   String? name;
   double?  basePrice;
 
