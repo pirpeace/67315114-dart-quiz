@@ -15,7 +15,8 @@ void main(){
   print("-----");
   print("หมวดเมนู : $categories");
   print("จำนวนเมนูทั้งหมด : ${menu.length} อย่าง");
-  print("ราคาลาเต้: ${menu
+  print("ราคาลาเต้: ${menu.values}");
+  print("-----");
+  print("เมนูราคาตั้งแต่ 50 บาทขึ้นไป : ");
 
- 
 }
